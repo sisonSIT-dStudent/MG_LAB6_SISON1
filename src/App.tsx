@@ -1,4 +1,5 @@
-import React, { useState, useRef, FormEvent } from "react";
+import React, { useState, useRef} from "react";
+import type { FormEvent } from 'react';
 import { Container, Form, Row, Col, Button, Card, Table } from 'react-bootstrap';
 import 'bootstrap/dist/css/bootstrap.min.css';
 
@@ -176,3 +177,4 @@ const App: React.FC = () => {
 };
 
 export default App;
+
